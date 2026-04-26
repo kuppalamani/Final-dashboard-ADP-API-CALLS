@@ -1,0 +1,2 @@
+# boto3 and urllib are part of the AWS Lambda Python runtime.
+# No external dependencies needed — just zip and upload.
